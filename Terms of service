@@ -1,0 +1,50 @@
+# Политика конфиденциальности
+
+**Дата вступления в силу:** 10 декабря 2026 г.
+
+Настоящая Политика конфиденциальности описывает, какие данные обрабатывает Discord-бот **Mindress** (далее — «Бот»). Используя Бота на сервере Discord или через команды, вы соглашаетесь с условиями данной политики.
+
+## 1. Какие данные собираются
+Для работы функций (выдача ролей, модерация, уведомления, обработка команд) Бот может временно обрабатывать или сохранять технические данные, предоставляемые Discord API:
+- Идентификаторы (ID) пользователей, серверов, каналов и ролей;
+- Настройки сервера, заданные администраторами (например, ID каналов для анонсов или логов);
+- Текст команд и аргументов, отправляемых Боту.
+
+Бот не собирает пароли, платёжные реквизиты, адреса электронной почты, IP-адреса и личные сообщения, не адресованные Боту.
+
+## 2. Как используются данные
+Собранные данные используются исключительно для обеспечения работы функций Бота. Данные не продаются, не сдаются в аренду и не передаются третьим лицам, за исключением случаев, предусмотренных правилами платформы Discord.
+
+## 3. Хранение и удаление данных
+- Данные хранятся только пока Бот используется на сервере или пока это необходимо для выполнения его функций.
+- При удалении Бота с сервера связанные с ним настройки удаляются автоматически или по запросу.
+- Вы можете в любой момент запросить полное удаление своих данных, связавшись с разработчиком.
+
+## 4. Контакты
+По вопросам работы Бота и удаления данных обращайтесь в Discord: **@auruxe**.
+
+
+# Privacy Policy
+
+**Effective Date:** December 10, 2026
+
+This Privacy Policy describes how the Discord bot **Mindress** ("the Bot") collects and uses data. By using the Bot on a Discord server or interacting with its commands, you agree to this policy.
+
+## 1. Data Collected
+To provide its features (role management, moderation, notifications, and command execution), the Bot may temporarily process or store technical data provided by the Discord API:
+- Discord User IDs, Server (Guild) IDs, Channel IDs, and Role IDs;
+- Server-specific configuration settings set by administrators (such as announcement or log channel IDs);
+- Command inputs and arguments sent directly to the Bot.
+
+The Bot does not collect passwords, payment details, email addresses, IP addresses, or private messages not directed to the Bot.
+
+## 2. How Data Is Used
+Collected data is used solely to operate and maintain the Bot's features. Data is never sold, rented, or shared with third parties, except as required by Discord's platform policies.
+
+## 3. Data Retention & Deletion
+- Data is retained only while the Bot remains active on a server or as required for its functionality.
+- Removing the Bot from a server deletes associated server configurations automatically or upon request.
+- You may request the deletion of your stored data at any time by contacting the developer.
+
+## 4. Contact
+For questions regarding this Privacy Policy or data deletion requests, contact the developer on Discord: **@auruxe**.
